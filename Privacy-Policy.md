@@ -24,6 +24,13 @@ This Privacy Policy governs the manner in which ReadMe collects, uses, maintains
 - [Personal Data of Children:](#personal-data-of-children)
 - [What Rights Do You Have Regarding Your Personal Data?](#what-rights-do-you-have-regarding-your-personal-data)
 - [Transfers of Personal Data:](#transfers-of-personal-data)
+- [Slack integration](#slack-integration)
+  - [Permissions](#permissions)
+  - [What we use](#what-we-use)
+  - [What we don't do](#what-we-dont-do)
+  - [Who we share it with](#who-we-share-it-with)
+  - [How long we keep it](#how-long-we-keep-it)
+  - [Uninstalling](#uninstalling)
 - [Changes to this privacy policy](#changes-to-this-privacy-policy)
 - [Your acceptance of these terms](#your-acceptance-of-these-terms)
 - [Contacting us](#contacting-us)
@@ -224,6 +231,49 @@ You have certain rights with respect to your Personal Data, including those set 
 ## Transfers of Personal Data:
 The Services are hosted and operated in the United States (“U.S.”) through Company and its service providers, and if you do not reside in the U.S., laws in the U.S. may differ from the laws where you reside. By using the Services, you acknowledge that any Personal Data about you, regardless of whether provided by you or obtained from a third party, is being provided to Company in the U.S. and will be hosted on U.S. servers, and you authorize Company to transfer, store and process your information to and in the U.S., and possibly other countries.  You hereby consent to the transfer of your data to the U.S. pursuant to a data processing agreement incorporating standard data protection clauses promulgated by the EC, a copy of which can be obtained at [https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32010D0087](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex%3A32010D0087).
 
+## Slack integration
+
+This section covers Slack data and takes precedence over the rest of this policy.
+
+### Permissions
+
+`app_mentions:read`, `channels:history`, `groups:history`, `chat:write`, `commands`, `incoming-webhook`, `reactions:read`, `reactions:write`, `users:read`, `users:read.email`. The app only sees channels it has been added to.
+
+### What we use
+
+- Messages in threads where someone mentions the app, including later replies, to answer questions and make documentation changes.
+- Reactions to the app's messages, as feedback.
+- The Slack name, email and photo of people who post in those channels, to match them to ReadMe accounts and credit requested changes. We don't store their other messages.
+- Slash command text, workspace and channel IDs, and access tokens, to run the app.
+- Feedback you send us, with your name and email, which goes to the ReadMe team.
+
+### What we don't do
+
+We don't sell Slack data or use it for advertising. We don't use it to train AI models, and our AI providers don't train on it.
+
+### Who we share it with
+
+- Anthropic, Google and OpenAI: LLM processing
+- TypeSafe AI: classifying messages
+- Langfuse: AI logs
+- Novu: direct message notifications
+- Google Web Risk: checking that links the app opens are safe
+- Our hosting and database providers
+
+The full list is at [https://trust.readme.com/subprocessors](https://trust.readme.com/subprocessors). They may keep data for a limited time under their own terms.
+
+### How long we keep it
+
+- Conversations: up to 30 days after the last activity in the thread
+- Our AI logs, which include the messages sent to the AI Writer: until they're no longer needed for debugging and quality, or you ask us to delete them
+- Slack profile details: up to 8 days
+- Access tokens: while the app is installed
+- Feedback: until it's no longer needed, or you ask us to delete it
+
+### Uninstalling
+
+Within 14 business days we delete your access tokens, conversations, and the names and emails saved with requests from people without a ReadMe account. AI logs aren't deleted automatically. We also keep a record that your workspace was connected, audit log entries, feedback you sent, and credit in your documentation's history. To ask for a copy or deletion, contact [gdpr@readme.io](mailto:gdpr@readme.io).
+
 ## Changes to this privacy policy
 
 ReadMe has the discretion to update this privacy policy at any time. When we do, we will revise the updated date at the bottom of this page and send you an email. We encourage Users to frequently check this page for any changes to stay informed about how we are helping to protect the personal information we collect. You acknowledge and agree that it is your responsibility to review this privacy policy periodically and become aware of modifications.
@@ -242,4 +292,4 @@ If you have any questions about this Privacy Policy, the practices of this site,
  * [support@readme.io](mailto:support@readme.io)
 * * *
 
-_This document was last updated on **April 25, 2024**_
+_This document was last updated on **November 30, 2026**_
